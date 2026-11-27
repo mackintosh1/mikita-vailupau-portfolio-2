@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mackintosh1.github.io/mikita-vailupau-portfolio-2/sitemap.xml
